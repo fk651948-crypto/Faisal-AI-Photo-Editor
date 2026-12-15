@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faisal AI Photo Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Faisal AI Photo Editor</h1>
+    <p>AI দিয়ে ছবি এডিট করুন</p>
+</header>
+
+<main>
+    <section class="editor">
+
+        <h2>আপনার ছবি নির্বাচন করুন</h2>
+
+        <input type="file" id="upload" accept="image/*">
+
+        <div class="preview">
+            <img id="preview" alt="Photo Preview">
+        </div>
+
+        <h2>Photo Editing</h2>
+
+        <label>Brightness</label>
+        <input type="range" id="brightness" min="0" max="200" value="100">
+
+        <label>Contrast</label>
+        <input type="range" id="contrast" min="0" max="200" value="100">
+
+        <label>Saturation</label>
+        <input type="range" id="saturation" min="0" max="200" value="100">
+
+        <button id="gray">Black & White</button>
+        <button id="reset">Reset</button>
+        <button id="download">Download Photo</button>
+
+        <h2>AI Photo Editing</h2>
+
+        <button id="removeBg">AI Background Remove</button>
+
+        <input type="text" id="bgPrompt" placeholder="নতুন ব্যাকগ্রাউন্ড লিখুন">
+
+        <button id="changeBg">AI Background Change</button>
+
+        <button id="enhance">AI Photo Enhance</button>
+
+        <p id="status">ছবি আপলোড করুন।</p>
+
+    </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

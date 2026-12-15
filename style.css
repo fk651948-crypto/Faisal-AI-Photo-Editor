@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #080d24, #172554);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px 12px;
+    background: #111c3d;
+    border-bottom: 2px solid #06b6d4;
+}
+
+h1 {
+    color: #22d3ee;
+    font-size: 27px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #cbd5e1;
+}
+
+.editor {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 22px;
+    background: #1e293b;
+    border-radius: 18px;
+}
+
+h2 {
+    margin: 20px 0;
+    color: #67e8f9;
+}
+
+.preview {
+    margin: 20px 0;
+}
+
+.preview img {
+    max-width: 100%;
+    max-height: 350px;
+    display: none;
+    margin: auto;
+    border-radius: 12px;
+}
+
+input {
+    margin: 12px 0;
+}
+
+input[type="file"],
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin: 7px 0;
+    border: none;
+    border-radius: 9px;
+    background: #06b6d4;
+    color: #082f49;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:active {
+    background: #67e8f9;
+}
+
+#status {
+    margin-top: 18px;
+    color: #67e8f9;
+}
